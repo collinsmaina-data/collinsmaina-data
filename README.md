@@ -9,7 +9,7 @@ Based in **Nairobi, Kenya** 🇰🇪, I combine a strong foundation in **Interna
 
 ### 🛠️ Tech Stack & Core Skills
 * **Data & Querying:** MySQL, SQL (Joins, CTEs, Window Functions, Aggregations), Excel (Pivot Tables, XLOOKUP, Financial & Economic Analysis)
-* **Programming & Visualization:** Python (Pandas, NumPy), Streamlit, Jupyter Notebook
+* **Programming & Visualization:** Python (Pandas, NumPy), Streamlit, Jupyter Notebook, Tableau
 * **Workflow & Version Control:** Git, GitHub, Command Line (CLI)
 
 ---
