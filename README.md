@@ -26,17 +26,18 @@
 
 ---
 
-## 🎯 Case files (my projects)
+## 🎯 Closed contracts (my projects)
 
-| 🗂 Case | 🔎 The question | 🧰 Weapons |
-|---|---|---|
-| [**SaaS Funnel Dashboard**](https://github.com/collinsmaina-data/saas-funnel-dashboard) ([live demo](https://saas-funnel-dashboard.streamlit.app)) | Where do prospects drop out of the sales funnel? | Python, Streamlit, Plotly |
-| [**Hospital Patient & Cost Analytics**](https://github.com/collinsmaina-data/hospital-analytics) | What drives patient volume and cost across 27,891 encounters (2011-2022)? | MySQL, Tableau Public |
-| [**ASOS Inventory: Phantom Revenue**](https://github.com/collinsmaina-data/asos-inventory-phantom-revenue) | How much revenue is lost when popular sizes sell out? | Python, Jupyter |
-| [**Maven Roasters Sales Dashboard**](https://github.com/collinsmaina-data/Maven-roasters-sales-dashboard) | What do 149,116 coffee transactions say about 3 NYC stores? | Excel |
-| [**Restaurant SQL Analysis**](https://github.com/collinsmaina-data/restaurant-sql-analysis) | Which orders and items drive revenue (12,234 order items)? | MySQL |
+<div align="center">
+<img src="https://raw.githubusercontent.com/collinsmaina-data/collinsmaina-data/main/assets/case-files.svg?v=1" width="100%" alt="Closed contracts - project list"/>
 
----
+[![SaaS Funnel](https://img.shields.io/badge/OPEN-SaaS_Funnel-00ff66?style=for-the-badge&labelColor=030805)](https://github.com/collinsmaina-data/saas-funnel-dashboard)
+[![Live Demo](https://img.shields.io/badge/LIVE-Demo-00ff66?style=for-the-badge&labelColor=030805)](https://saas-funnel-dashboard.streamlit.app)
+[![Hospital](https://img.shields.io/badge/OPEN-Hospital_Analytics-00ff66?style=for-the-badge&labelColor=030805)](https://github.com/collinsmaina-data/hospital-analytics)
+[![ASOS](https://img.shields.io/badge/OPEN-ASOS_Inventory-00ff66?style=for-the-badge&labelColor=030805)](https://github.com/collinsmaina-data/asos-inventory-phantom-revenue)
+[![Maven](https://img.shields.io/badge/OPEN-Maven_Roasters-00ff66?style=for-the-badge&labelColor=030805)](https://github.com/collinsmaina-data/Maven-roasters-sales-dashboard)
+[![Restaurant](https://img.shields.io/badge/OPEN-Restaurant_SQL-00ff66?style=for-the-badge&labelColor=030805)](https://github.com/collinsmaina-data/restaurant-sql-analysis)
+</div>
 
 ## ⚡ Arsenal
 
