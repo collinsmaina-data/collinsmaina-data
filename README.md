@@ -1,5 +1,4 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Collins%20Maina&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Turning%20messy%20data%20into%20decisions&descSize=20&descAlignY=58" width="100%" alt="header"/>
-
+<img src="https://raw.githubusercontent.com/collinsmaina-data/collinsmaina-data/main/assets/contract-board.svg" width="100%" alt="Collins Maina - Continental contract board"/>
 <div align="center">
 
 [![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00D4AA&center=true&vCenter=true&width=700&lines=Data+Analyst+%7C+Nairobi%2C+Kenya+%F0%9F%87%B0%F0%9F%87%AA;I+find+where+the+money+leaks;SQL+%C2%B7+Python+%C2%B7+Excel+%C2%B7+Tableau;English+%C2%B7+Swahili+%C2%B7+%E4%B8%AD%E6%96%87;Open+to+remote+roles)](https://github.com/collinsmaina-data)
