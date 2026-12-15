@@ -26,7 +26,7 @@
 
 ---
 
-## 🎯 Closed contracts (my projects)
+## Closed contracts (my projects)
 
 <div align="center">
 <img src="https://raw.githubusercontent.com/collinsmaina-data/collinsmaina-data/main/assets/case-files.svg?v=1" width="100%" alt="Closed contracts - project list"/>
@@ -39,7 +39,7 @@
 [![Restaurant](https://img.shields.io/badge/OPEN-Restaurant_SQL-00ff66?style=for-the-badge&labelColor=030805)](https://github.com/collinsmaina-data/restaurant-sql-analysis)
 </div>
 
-## ⚡ Arsenal
+## Arsenal
 
 <div align="center">
 
@@ -59,7 +59,7 @@
 
 ---
 
-## 📈 My GitHub, analysed (of course)
+## My GitHub, analysed (of course)
 
 <div align="center">
 
@@ -72,7 +72,7 @@
 
 <div align="center">
 
-### 📫 Let's talk data
+### Let's talk data
 
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/collinsmaina1997)
 [![Email](https://img.shields.io/badge/Email-00D4AA?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:collinsmaina2026@outlook.com)
