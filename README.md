@@ -9,7 +9,19 @@
 </div>
 
 ---
+<div align="center">
+  <img src="assets/contract-board.svg" width="100%" alt="Collins Maina - Continental contract board"/>
+</div>
 
+## 🪙 Rules of the Continental (my analyst code)
+
+| Rule | Meaning |
+|---|---|
+| **Rule 1** | No dirty data on Continental grounds. Clean it first. |
+| **Rule 2** | Every chart must answer a question. |
+| **Rule 3** | Show the finding, not just the dashboard. |
+| **Rule 4** | Document everything. The next analyst is also you. |
+| **Rule 5** | Ship it. A live dashboard beats a perfect notebook. |
 ## 🧾 Who am I? Let me query that.
 
 ```sql
