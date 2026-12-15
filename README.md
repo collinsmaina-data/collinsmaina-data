@@ -14,7 +14,7 @@
 <img src="https://raw.githubusercontent.com/collinsmaina-data/collinsmaina-data/main/assets/contract-board.svg?v=3" width="100%" alt="Collins Maina - Continental contract board"/>
 </div>
 
-## 🪙 Rules of the Continental (my analyst code)
+## Rules of the Continental (my analyst code)
 
 | Rule | Meaning |
 |---|---|
