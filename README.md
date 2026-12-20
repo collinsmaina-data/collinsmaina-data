@@ -1,84 +1,53 @@
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=220&section=header&text=Collins%20Maina&fontSize=58&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Turning%20messy%20data%20into%20decisions&descSize=20&descAlignY=58" width="100%" alt="header"/>
+<h1 align="center">Hey <img src="https://raw.githubusercontent.com/SP-XD/SP-XD/refs/heads/main/images/Developer.gif" height="30px" width="30px"> I'm Collins Maina</h1>
+
+<img src="https://i.pinimg.com/originals/42/b4/22/42b4229a9ec3145edaa895b2415dd720.gif" alt="Banner" width="100%" />
+
+## 📌 About Me
+- 💡 <em><em>✏️ A sentence about you and what you do.</em></em>
+
+## 📊 GitHub Stats & Trophies
+<p align="center">
+  <!-- <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=header_image&amp;utm_content=collinsmaina-data"><img src="https://www.gitskins.com/api/section/stats?username=collinsmaina-data&theme=github-dark&mode=dark" alt="collinsmaina-data's GitHub Stats" width="49%" /></a> -->
+  <img src="https://streak-stats.demolab.com/?user=collinsmaina-data&theme=nightowl&hide_border=true&cache_seconds=86400" alt="collinsmaina-data's GitHub Streak"  />
+</p>
+
+<!-- <p align="center">
+  <img src="https://www.gitskins.com/api/section/stack?username=collinsmaina-data&theme=github-dark&mode=dark" alt="Top Languages" />
+</p> -->
+<p align="center">
+  <img src="https://www.gitskins.com/api/section/stats?username=collinsmaina-data&theme=github-dark&mode=dark" alt="Collins Maina's GitHub Trophies" />
+</p>
+<p align="center">
+  <img height="280em" src="https://www.gitskins.com/api/section/heatmap?username=collinsmaina-data&theme=github-dark&mode=dark" alt="collinsmaina-data's Activity Graph" />
+</p>
+
+## 🛠️ Languages & Tools
+
+> ## Programming Languages
+<p align="center">  <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/python/python-original.svg" alt="Python" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/java/java-original.svg" alt="Java" width="48" height="48" style="margin: 4px;" /> </p>
+
+> ## Frontend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/react/react-original.svg" alt="React" width="48" height="48" style="margin: 4px;" /> <img src="https://cdn.worldvectorlogo.com/logos/nextjs-2.svg" alt="Next.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/html5/html5-original.svg" alt="HTML5" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/css3/css3-original.svg" alt="CSS3" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/tailwindcss/tailwindcss-icon.svg" alt="Tailwind CSS" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/bootstrap/bootstrap-plain.svg" alt="Bootstrap" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Backend
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/nodejs/nodejs-original.svg" alt="Node.js" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/express/express-original.svg" alt="Express.js" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Database
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mysql/mysql-original.svg" alt="MySQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/postgresql/postgresql-original.svg" alt="PostgreSQL" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/mongodb/mongodb-original.svg" alt="MongoDB" width="48" height="48" style="margin: 4px;" /> <img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/redis/redis-original.svg" alt="Redis" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/sqlite/sqlite-icon.svg" alt="SQLite" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## DevOps & Cloud
+<p align="center"><img src="https://raw.githubusercontent.com/devicons/devicon/master/icons/docker/docker-original.svg" alt="Docker" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/kubernetes/kubernetes-icon.svg" alt="Kubernetes" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/amazon_aws/amazon_aws-icon.svg" alt="AWS" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/google_cloud/google_cloud-icon.svg" alt="Google Cloud" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/microsoft_azure/microsoft_azure-icon.svg" alt="Azure" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/jenkins/jenkins-icon.svg" alt="Jenkins" width="48" height="48" style="margin: 4px;" /></p>
+
+> ## Tools
+<p align="center"><img src="https://www.vectorlogo.zone/logos/git-scm/git-scm-icon.svg" alt="Git" width="48" height="48" style="margin: 4px;" /> <img src="https://www.vectorlogo.zone/logos/visualstudio_code/visualstudio_code-icon.svg" alt="VS Code" width="48" height="48" style="margin: 4px;" /> </p>
+
+## 🔗 Connect with Me
+<p align="center"><a href="https://www.linkedin.com/in/your-handle" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/LinkedIN.svg" alt="LinkedIN" width="40" height="40" style="margin: 0 8px;"/></a> <a href="https://mail.google.com/mail/?view=cm&amp;fs=1&amp;to=jyotirmaybiswas.workspace@gmail.com&amp;su=Connecting%20with%20Collins%20Maina" target="_blank"><img src="https://raw.githubusercontent.com/gauravghongde/social-icons/9d939e1c5b7ea4a24ac39c3e4631970c0aa1b920/SVG/Color/Gmail.svg" alt="Gmail" width="40" height="40" style="margin: 0 8px;"/></a></p>
 
 <div align="center">
-
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=600&size=22&pause=1200&color=00D4AA&center=true&vCenter=true&width=700&lines=Data+Analyst+%7C+Nairobi%2C+Kenya+%F0%9F%87%B0%F0%9F%87%AA;I+find+where+the+money+leaks;SQL+%C2%B7+Python+%C2%B7+Excel+%C2%B7+Tableau;English+%C2%B7+Swahili+%C2%B7+%E4%B8%AD%E6%96%87;Open+to+remote+roles)](https://github.com/collinsmaina-data)
-
-![Profile views](https://komarev.com/ghpvc/?username=collinsmaina-data&color=00d4aa&style=for-the-badge&label=VISITORS)
-
+  <!---->
 </div>
 
----
+<p align="center"><sub>Collins Maina</sub></p>
 
-<div align="center">
-<img src="https://raw.githubusercontent.com/collinsmaina-data/collinsmaina-data/main/assets/contract-board.svg?v=3" width="100%" alt="Collins Maina - Continental contract board"/>
-</div>
-
-## Rules of the Continental (my analyst code)
-
-| Rule | Meaning |
-|---|---|
-| **Rule 1** | No dirty data on Continental grounds. Clean it first. |
-| **Rule 2** | Every chart must answer a question. |
-| **Rule 3** | Show the finding, not just the dashboard. |
-| **Rule 4** | Document everything. The next analyst is also you. |
-| **Rule 5** | Ship it. A live dashboard beats a perfect notebook. |
-
----
-
-## Closed contracts (my projects)
-
-<div align="center">
-<img src="https://raw.githubusercontent.com/collinsmaina-data/collinsmaina-data/main/assets/case-files.svg?v=1" width="100%" alt="Closed contracts - project list"/>
-
-[![SaaS Funnel](https://img.shields.io/badge/OPEN-SaaS_Funnel-00ff66?style=for-the-badge&labelColor=030805)](https://github.com/collinsmaina-data/saas-funnel-dashboard)
-[![Live Demo](https://img.shields.io/badge/LIVE-Demo-00ff66?style=for-the-badge&labelColor=030805)](https://saas-funnel-dashboard.streamlit.app)
-[![Hospital](https://img.shields.io/badge/OPEN-Hospital_Analytics-00ff66?style=for-the-badge&labelColor=030805)](https://github.com/collinsmaina-data/hospital-analytics)
-[![ASOS](https://img.shields.io/badge/OPEN-ASOS_Inventory-00ff66?style=for-the-badge&labelColor=030805)](https://github.com/collinsmaina-data/asos-inventory-phantom-revenue)
-[![Maven](https://img.shields.io/badge/OPEN-Maven_Roasters-00ff66?style=for-the-badge&labelColor=030805)](https://github.com/collinsmaina-data/Maven-roasters-sales-dashboard)
-[![Restaurant](https://img.shields.io/badge/OPEN-Restaurant_SQL-00ff66?style=for-the-badge&labelColor=030805)](https://github.com/collinsmaina-data/restaurant-sql-analysis)
-</div>
-
-## Arsenal
-
-<div align="center">
-
-![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=for-the-badge&logo=mysql&logoColor=white)
-![Python](https://img.shields.io/badge/Python-3776AB?style=for-the-badge&logo=python&logoColor=white)
-![Pandas](https://img.shields.io/badge/pandas-150458?style=for-the-badge&logo=pandas&logoColor=white)
-![Excel](https://img.shields.io/badge/Excel-217346?style=for-the-badge&logo=microsoftexcel&logoColor=white)
-![Tableau](https://img.shields.io/badge/Tableau-E97627?style=for-the-badge&logo=tableau&logoColor=white)
-![Streamlit](https://img.shields.io/badge/Streamlit-FF4B4B?style=for-the-badge&logo=streamlit&logoColor=white)
-![Plotly](https://img.shields.io/badge/Plotly-3F4F75?style=for-the-badge&logo=plotly&logoColor=white)
-![Jupyter](https://img.shields.io/badge/Jupyter-F37626?style=for-the-badge&logo=jupyter&logoColor=white)
-![Git](https://img.shields.io/badge/Git-F05032?style=for-the-badge&logo=git&logoColor=white)
-
-**In training:** Power BI ⚙️ and cloud data tools ☁️
-
-</div>
-
----
-
-## My GitHub, analysed (of course)
-
-<div align="center">
-
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=collinsmaina-data&show_icons=true&theme=tokyonight&hide_border=true&count_private=true" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=collinsmaina-data&layout=compact&theme=tokyonight&hide_border=true" />
-
-</div>
-
----
-
-<div align="center">
-
-### Let's talk data
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/collinsmaina1997)
-[![Email](https://img.shields.io/badge/Email-00D4AA?style=for-the-badge&logo=maildotru&logoColor=white)](mailto:collinsmaina2026@outlook.com)
-
-*"Without data you're just another person with an opinion."*
-
-</div>
-
-<img src="https://capsule-render.vercel.app/api?type=waving&color=gradient&customColorList=6,11,20&height=100&section=footer" width="100%" alt="footer"/>
+<p align="center"><sub>Collins Maina · <a href="https://www.gitskins.com/readme-generator?template=community-data-science-5h56">Data Science</a> template by <a href="https://www.gitskins.com/creators/Jyotirmay-ai">@Jyotirmay-ai</a> · generated with <a href="https://www.gitskins.com/github-profile-readme-generator?utm_source=github_readme&amp;utm_medium=readme&amp;utm_campaign=footer&amp;utm_content=collinsmaina-data">GitSkins</a></sub></p>
