@@ -1,6 +1,6 @@
 <div align="center">
 
-<img src="./assets/hero.svg" width="100%" alt="Collins Maina, data analyst. Photo dissolving into Matrix-style code rain."/>
+<img src="./hero.svg" width="100%" alt="Collins Maina, data analyst. Photo dissolving into Matrix-style code rain."/>
 
 <br/>
 
