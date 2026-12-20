@@ -22,7 +22,7 @@ location    : Nairobi, Kenya
 studying    : Diploma in Data Management and Analytics (KASNEB), KCA University
 degree      : BA International Business Management, Dongbei University of Finance and Economics
 languages   : English, Swahili, Mandarin (HSK 3)
-learning    : Power BI, Tableau, cloud data tools
+learning    : Power BI, cloud data tools
 looking_for : data analyst roles: remote, Nairobi or abroad
 ```
 
@@ -41,6 +41,7 @@ Before moving into data, I worked in operations and client services, keeping con
 ![Pandas](https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=00ff41)
 ![Jupyter](https://img.shields.io/badge/Jupyter-000000?style=for-the-badge&logo=jupyter&logoColor=00ff41)
 ![Excel](https://img.shields.io/badge/Excel-000000?style=for-the-badge&logo=microsoftexcel&logoColor=00ff41)
+![Power BI](https://img.shields.io/badge/Power%20BI-000000?style=for-the-badge&logo=powerbi&logoColor=00ff41)
 ![Tableau](https://img.shields.io/badge/Tableau-000000?style=for-the-badge&logo=tableau&logoColor=00ff41)
 ![Streamlit](https://img.shields.io/badge/Streamlit-000000?style=for-the-badge&logo=streamlit&logoColor=00ff41)
 ![Plotly](https://img.shields.io/badge/Plotly-000000?style=for-the-badge&logo=plotly&logoColor=00ff41)
@@ -52,7 +53,7 @@ Before moving into data, I worked in operations and client services, keeping con
 |---|---|
 | **Querying** | SQL (joins, aggregations, filtering) in MySQL |
 | **Analysis** | Python (Pandas, Jupyter notebooks), advanced Excel (Pivot Tables, XLOOKUP, VLOOKUP) |
-| **Visualisation** | Tableau Public, Streamlit, Plotly, Matplotlib, Excel dashboards |
+| **Visualisation** | Power BI (learning), Tableau Public, Streamlit, Plotly, Matplotlib, Excel dashboards |
 | **Data quality** | Cleaning, validation, reconciliation |
 
 ---
