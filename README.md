@@ -35,7 +35,8 @@ Before moving into data, I worked in operations and client services, keeping con
 ## `> ls ./stack`
 
 <div align="center">
-
+  
+[Bank Customer Churn Analysis & Classification](https://github.com/collinsmaina-data/bank-customer-churn-analysis)
 ![MySQL](https://img.shields.io/badge/MySQL-000000?style=for-the-badge&logo=mysql&logoColor=00ff41)
 ![Python](https://img.shields.io/badge/Python-000000?style=for-the-badge&logo=python&logoColor=00ff41)
 ![Pandas](https://img.shields.io/badge/Pandas-000000?style=for-the-badge&logo=pandas&logoColor=00ff41)
